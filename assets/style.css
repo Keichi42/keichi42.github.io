@@ -1,0 +1,29 @@
+:root{--ink:#111;--sub:#555;--line:#ddd;--point:#7a2e1f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.75;word-break:keep-all}
+header,main{max-width:680px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 20px;padding-top:36px;padding-bottom:28px}
+.name{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+nav a{color:var(--sub);text-decoration:none;margin-left:18px}
+nav a:first-child{margin-left:0}
+nav a.on{color:var(--ink);font-weight:700}
+main{padding-bottom:80px}
+h1{font-size:28px;line-height:1.35;margin:24px 0 12px}
+h2{font-size:19px;margin:44px 0 10px}
+p{margin:0 0 16px}
+a{color:var(--point)}
+ul{padding-left:20px;margin:0 0 16px}
+li{margin-bottom:6px}
+.lead{font-size:21px;line-height:1.55;font-weight:600;margin:28px 0 24px}
+.date,.sub{color:var(--sub);font-size:15px}
+.list{list-style:none;padding:0}
+.list li{display:flex;gap:16px;margin-bottom:12px}
+.list .date{flex:0 0 92px}
+.empty{color:var(--sub)}
+table{border-collapse:collapse;width:100%;margin:0 0 16px}
+th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;font-size:16px}
+.name,.lead,h1,h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif}
+.name{font-size:21px;letter-spacing:-0.01em}
+.lead{font-weight:700;font-size:22px;line-height:1.6}
+h2{font-size:18px}
